@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Graciela Rodríguez Peláez · Aerospace Engineer · Portfolio</title>
+  <meta name="description" content="Engineering portfolio of Graciela Rodríguez Peláez: propulsion, testing, CFD and composite structures.">
+  <meta property="og:title" content="Graciela Rodríguez Peláez · Engineering portfolio">
+  <meta property="og:description" content="Propulsion, testing and numerical simulation. Selected engineering projects.">
+  <meta property="og:image" content="assets/img/tfg/duct-front.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#top" aria-label="Home"><span data-bind="initials">GR</span><i>.</i></a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span><span></span></button>
+      <nav class="nav__links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="nav__cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="rule"></span>Engineering portfolio · <span data-bind="year"></span></p>
+          <h1 class="hero__name" data-bind="name">Graciela Rodríguez Peláez</h1>
+          <p class="hero__role" data-bind="role">Aerospace Engineer</p>
+          <p class="hero__tagline" data-bind="tagline"></p>
+          <div class="hero__actions">
+            <a class="btn btn--dark" href="#projects">Selected work <span aria-hidden="true">→</span></a>
+            <a class="btn btn--line" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <figure class="hero__media">
+          <div class="block block--back" aria-hidden="true"></div>
+          <a class="hero__img" href="project.html?p=electric-propulsion-test-bench">
+            <img src="assets/img/tfg/duct-front.jpg" alt="Three-blade propeller inside a brass duct on the electric propulsion test bench" width="1600" height="1535">
+          </a>
+          <figcaption class="hero__caption">
+            <span class="mono">Featured · 01</span>
+            Electric propulsion test bench, designed and built for my thesis
+          </figcaption>
+          <span class="vertical" aria-hidden="true">Selected work</span>
+        </figure>
+      </div>
+      <div class="wrap">
+        <ul class="highlights" data-list="highlights"></ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="sec-head"><span class="sec-num">01</span><span class="sec-title">About me</span><span class="sec-line"></span><span class="sec-side">The Portfolio</span></div>
+        <div class="about">
+          <div class="about__photo">
+            <div class="block block--soft" aria-hidden="true"></div>
+            <div class="about__frame" data-slot="photo"></div>
+          </div>
+          <div class="about__body">
+            <h2 class="display">Hello,<br>I'm <span data-bind="shortName">Graciela</span>.</h2>
+            <div class="about__text" data-list="about"></div>
+            <p class="label">Areas I'm interested in</p>
+            <ul class="chips" data-list="interests"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section--tint" id="skills">
+      <div class="wrap">
+        <div class="sec-head"><span class="sec-num">02</span><span class="sec-title">Skills</span><span class="sec-line"></span><span class="sec-side">Tools &amp; methods</span></div>
+        <h2 class="display display--sm">What I work with</h2>
+        <p class="lead">Tools and methods from my CV and the projects in this portfolio.</p>
+        <div class="skills" data-list="skills"></div>
+        <div class="soft">
+          <div>
+            <p class="label">Soft skills</p>
+            <ul class="chips" data-list="softSkills"></ul>
+          </div>
+          <div>
+            <p class="label">Languages</p>
+            <ul class="langs" data-list="languages"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="sec-head"><span class="sec-num">03</span><span class="sec-title">Selected projects</span><span class="sec-line"></span><span class="sec-side">Selected work</span></div>
+        <h2 class="display display--sm">Projects</h2>
+        <p class="lead">A selection from my Bachelor's, Master's and Erasmus+ years, all academic projects. Click a project for the full case study.</p>
+        <div class="projects" data-list="projects"></div>
+
+        <div class="other">
+          <p class="label">Other work</p>
+          <div class="other__list" data-list="otherWork"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & EXPERIENCE -->
+    <section class="section section--tint" id="experience">
+      <div class="wrap">
+        <div class="sec-head"><span class="sec-num">04</span><span class="sec-title">Education &amp; experience</span><span class="sec-line"></span><span class="sec-side">Background</span></div>
+        <div class="timeline-grid">
+          <div>
+            <h2 class="display display--sm">Education</h2>
+            <ol class="timeline" data-list="education"></ol>
+          </div>
+          <div>
+            <h2 class="display display--sm">Experience</h2>
+            <ol class="timeline" data-list="experience"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <div class="sec-head sec-head--light"><span class="sec-num">05</span><span class="sec-title">Contact</span><span class="sec-line"></span><span class="sec-side">Thanks</span></div>
+        <div class="contact__grid">
+          <h2 class="contact__title">Let's build<br>something<br>that works.</h2>
+          <div class="contact__body">
+            <p>Motivated to apply my technical training to real engineering projects. Write to me or find me on LinkedIn.</p>
+            <ul class="contact__list" data-list="contact"></ul>
+          </div>
+        </div>
+      </div>
+      <span class="contact__thanks" aria-hidden="true">Thanks</span>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© <span data-bind="year"></span> <span data-bind="name"></span></span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/motion.js"></script>
+</body>
+</html>
